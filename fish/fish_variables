@@ -1,0 +1,43 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export FZF_DEFAULT_OPTS:\x20\x20\x2d\x2dcolor\x3dbg\x2b\x3a\x233d373d\x2cbg\x3a\x23161217\x2cspinner\x3a\x23f5b7b5\x2chl\x3a\x23e3b7f3\x20\x20\x20\x2d\x2dcolor\x3dfg\x3a\x23e9e0e7\x2cheader\x3a\x23e3b7f3\x2cinfo\x3a\x23f5b7b5\x2cpointer\x3a\x23e9e0e7\x20\x20\x20\x2d\x2dcolor\x3dmarker\x3a\x23ffb4ab\x2cfg\x2b\x3a\x23e9e0e7\x2cprompt\x3a\x23e3b7f3\x2chl\x2b\x3a\x23e3b7f3\x20\x20\x20\x2d\x2dcolor\x3dselected\x2dbg\x3a\x233d373d\x20\x20\x20\x2d\x2dmulti
+SETUVAR __fish_initialized:3800
+SETUVAR fish_color_autosuggestion:dee3e5
+SETUVAR fish_color_cancel:dee3e5
+SETUVAR fish_color_command:82d3e1
+SETUVAR fish_color_comment:dee3e5
+SETUVAR fish_color_cwd:dee3e5
+SETUVAR fish_color_cwd_root:red
+SETUVAR fish_color_end:b1cbd0
+SETUVAR fish_color_error:ffb4ab
+SETUVAR fish_color_escape:0f1a37
+SETUVAR fish_color_gray:343a3b
+SETUVAR fish_color_history_current:\x2d\x2dbold
+SETUVAR fish_color_host:dee3e5
+SETUVAR fish_color_host_remote:dee3e5
+SETUVAR fish_color_keyword:dae2ff
+SETUVAR fish_color_normal:dee3e5
+SETUVAR fish_color_operator:dae2ff
+SETUVAR fish_color_option:82d3e1
+SETUVAR fish_color_param:bbc6ea
+SETUVAR fish_color_quote:dee3e5
+SETUVAR fish_color_redirection:bbc6ea
+SETUVAR fish_color_search_match:\x2d\x2dbackground\x3d899294
+SETUVAR fish_color_selection:\x2d\x2dbackground\x3d899294
+SETUVAR fish_color_status:dee3e5
+SETUVAR fish_color_user:dee3e5
+SETUVAR fish_color_valid_path:\x2d\x2dunderline
+SETUVAR fish_key_bindings:fish_default_key_bindings
+SETUVAR fish_pager_color_background:\x1d
+SETUVAR fish_pager_color_completion:82d3e1
+SETUVAR fish_pager_color_description:82d3e1
+SETUVAR fish_pager_color_prefix:bbc6ea
+SETUVAR fish_pager_color_progress:82d3e1
+SETUVAR fish_pager_color_secondary_background:\x1d
+SETUVAR fish_pager_color_secondary_completion:\x1d
+SETUVAR fish_pager_color_secondary_description:\x1d
+SETUVAR fish_pager_color_secondary_prefix:\x1d
+SETUVAR fish_pager_color_selected_background:\x1d
+SETUVAR fish_pager_color_selected_completion:\x1d
+SETUVAR fish_pager_color_selected_description:\x1d
+SETUVAR fish_pager_color_selected_prefix:\x1d
